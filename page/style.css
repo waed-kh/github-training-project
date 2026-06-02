@@ -183,6 +183,34 @@ img {
     gap: 18px;
 }
 
+.features-strip {
+    width: min(1120px, calc(100% - 32px));
+    margin: 0 auto 64px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1px;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--line);
+    box-shadow: var(--shadow);
+}
+
+.features-strip div {
+    padding: 20px;
+    background: var(--surface);
+}
+
+.features-strip strong,
+.features-strip span {
+    display: block;
+}
+
+.features-strip span {
+    margin-top: 4px;
+    color: var(--muted);
+}
+
 .info-card,
 .category-card {
     background: var(--surface);
@@ -327,7 +355,8 @@ img {
     }
 
     .info-grid,
-    .category-grid {
+    .category-grid,
+    .features-strip {
         grid-template-columns: 1fr;
     }
 
