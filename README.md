@@ -38,6 +38,10 @@ screenshots/home-page.png
 2. افتح ملف `index.html` أو `page/index.html` في المتصفح.
 3. تنقل بين الصفحات من خلال الـ Navbar.
 
+## رابط GitHub
+
+https://github.com/waed-kh/github-training-project
+
 ## أوامر Git المستخدمة
 
 ```bash
@@ -53,4 +57,4 @@ git merge feature/design-update
 
 ## اسم الطالب
 
-اكتب اسمك هنا.
+اكتب اسمك هنا قبل التسليم.

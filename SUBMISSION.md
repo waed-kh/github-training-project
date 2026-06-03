@@ -2,7 +2,7 @@
 
 ## اسم الطالب
 
-اكتب اسمك هنا
+اكتب اسمك هنا قبل التسليم
 
 ## اسم المشروع
 
@@ -39,7 +39,7 @@ git merge feature/design-update
 
 ## رابط المشروع
 
-ضع رابط GitHub Repository هنا بعد رفع المشروع.
+https://github.com/waed-kh/github-training-project
 
 ## صور المشروع
 
